@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentina Rey - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-name">Valentina Rey Cabas Miranda</div>
+
+    <!-- burger button, visible only on mobile -->
+    <button id="button_menu" onclick="ShowMenu()">≡</button>
+
+    <nav class="main-menu">
+      <ul>
+        <li><a href="#about">ABOUT ME</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><a href="hobbies.html">MY HOBBIES</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- welcome message shown by JS -->
+  <div id="welcome-msg" class="welcome-msg">
+    Welcome to my portfolio! Glad you're here.
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div>
+      <p class="hero-tag">Coder riwi</p>
+      <h1 class="hero-title">
+        I build digital<br>
+        solutions that<br>
+        make sense.
+      </h1>
+      <p class="hero-subtitle" id="hero-para">
+        I enjoy working with data, backend logic, and web development to create
+        structured, functional, and meaningful systems.
+      </p>
+
+      <!-- button that changes the paragraph text -->
+      <button class="btn" onclick="ChangeParagraph()">Learn more about me</button>
+    </div> 
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <p class="section-label">01 — About Me</p>
+    <h2 class="section-title">Hello World, I'm Valentina Cabas</h2>
+
+    <div class="about-grid">
+      <div>
+        <p>
+          I'm a Telematics Engineering student who enjoys turning ideas into real systems. I'm especially interested in
+          working with data, backend logic, and web development.
+        </p>
+        <p>
+          For me, coding is not just about writing lines of code — it's about solving problems and building structured,
+          meaningful solutions. I'm always looking for new challenges that help me grow and continuously improve my skills.
+        </p>
+
+        <div class="skills-list">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">SQL</span>
+        </div>
+      </div>
+
+      <div>
+        <p>
+          Outside of coding, I enjoy learning new things, listening to music, and spending time with my family and my
+          dog. I like to keep a balance between studying, working, and resting, because that helps me stay motivated and
+          creative.
+        </p>
+        <p>
+          Currently, I'm open to academic projects and collaborations where I can keep learning and growing. Got
+          something in mind?
+          <a href="#contact">Let's talk</a>
+        </p>
+
+        <!-- toggle button for extra info -->
+        <button class="btn-outline" onclick="ToggleExtra()">Show extra info</button>
+        <div id="extra-info" class="extra-info">
+          <p>
+            I am currently in my second semester at Riwi, studying software development with a focus on full-stack
+            web technologies. My long-term goal is to work in data engineering or backend systems at scale.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-label">02 — Projects</p>
+    <h2 class="section-title">Selected Work</h2>
+
+    <ul class="projects-grid">
+
+      <li>
+        <a href="https://github.com/valncabs/Pybank" class="project-card" target="_blank">
+          <div class="project-number">01</div>
+          <div class="project-name">Pybank</div>
+          <p class="project-desc">
+            A financial management system focused on handling transactions and data efficiently.
+            Includes backend logic, data processing, and a structured interface for managing operations.
+          </p>
+          <div class="project-link">View project</div>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/brayanlozada1102-collab/C3_Customer_Order_Management_System" class="project-card" target="_blank">
+          <div class="project-number">02</div>
+          <div class="project-name">Order Management System</div>
+          <p class="project-desc">
+            An order management system developed using data structures such as collections.
+            It allows efficient organization, processing, and management of orders.
+          </p>
+          <div class="project-link">View project</div>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/valncabs/html" class="project-card" target="_blank">
+          <div class="project-number">03</div>
+          <div class="project-name">BMW Website</div>
+          <p class="project-desc">
+            A website inspired by the BMW brand, focused on delivering a modern and engaging visual experience.
+            Features responsive design.
+          </p>
+          <div class="project-link">View project</div>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://github.com/valncabs/Inventory_3" class="project-card" target="_blank">
+          <div class="project-number">04</div>
+          <div class="project-name">Inventory</div>
+          <p class="project-desc">
+            An inventory management system designed to efficiently control and organize products.
+            Includes data handling, tracking of stock in and out, and a collection-based structure.
+          </p>
+          <div class="project-link">View project</div>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label">03 — Contact</p>
+    <h2 class="section-title">Let's Work Together</h2>
+
+    <div class="contact-wrapper">
+      <p>
+        Have a project in mind or just want to say hello?
+        Fill out the form and I'll get back to you within 24 hours.
+      </p>
+
+      <form action="#">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project or idea..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>2026 Valentina Rey Cabas Miranda. Made with care in Barranquilla</p>
+    <nav>
+      <a href="https://github.com/valncabs">GitHub</a>
+      <br>
+      <a href="#about">About me</a>
+      <br>
+      <a href="hobbies.html">My Hobbies</a>
+    </nav>
+  </footer>
+
+  <!-- JS file linked before closing body tag -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

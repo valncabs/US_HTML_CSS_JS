@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobbies - Valentina Rey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-name">Valentina Rey Cabas Miranda</div>
+
+    <button id="button_menu" onclick="ShowMenu()">≡</button>
+
+    <nav class="main-menu">
+      <ul>
+        <li><a href="index.html#about">ABOUT ME</a></li>
+        <li><a href="index.html#projects">PROJECTS</a></li>
+        <li><a href="index.html#contact">CONTACT</a></li>
+        <li><a href="index.html">BACK TO PORTFOLIO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <div class="hobbies-header">
+    <p class="section-label">Beyond the screen</p>
+    <h1>Hobbies & Interests</h1>
+    <p>The things I love doing when I'm not writing code.</p>
+  </div>
+
+  <!-- HOBBY CARDS - 3 column grid -->
+  <div class="gallery">
+    <div class="gallery-grid">
+
+      <!-- Card 1 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/1.jpg" alt="Photography hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Creative</p>
+          <h2 class="hobby-name">Photography</h2>
+          <p class="hobby-desc">
+            I love capturing everyday moments with my camera — the golden light of a late afternoon,
+            street scenes, and the small details most people walk past. Photography taught me to slow
+            down and really look at the world around me.
+          </p>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/2.jpg" alt="Reading hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Learning</p>
+          <h2 class="hobby-name">Reading</h2>
+          <p class="hobby-desc">
+            From science fiction to design theory, I always have a book on my nightstand. Reading keeps
+            my mind sharp and constantly feeds my creativity. My current favorites are anything by Ted
+            Chiang and books on cognitive psychology.
+          </p>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/3.jpg" alt="Hiking hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Outdoor</p>
+          <h2 class="hobby-name">Hiking</h2>
+          <p class="hobby-desc">
+            Getting away from screens and into nature is my favorite way to recharge. I try to hit a
+            new trail every month — the Sierra Nevada de Santa Marta is my absolute favorite place on
+            earth so far.
+          </p>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/4.jpg" alt="Music hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Music</p>
+          <h2 class="hobby-name">Listening to Music</h2>
+          <p class="hobby-desc">
+            Music is a constant companion for me — whether I'm studying, coding, or just resting.
+            I explore many genres and believe a good playlist can completely change your mood and focus.
+          </p>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/1.jpg" alt="Coding hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Tech</p>
+          <h2 class="hobby-name">Personal Projects</h2>
+          <p class="hobby-desc">
+            Even outside of school, I enjoy building small apps and experimenting with new technologies.
+            It's the best way I've found to actually learn — by doing something real and making mistakes.
+          </p>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="hobby-card">
+        <div class="hobby-img-wrapper">
+          <img src="images/2.jpg" alt="Family time hobby">
+        </div>
+        <div class="hobby-info">
+          <p class="hobby-category">Family</p>
+          <h2 class="hobby-name">Time with Family</h2>
+          <p class="hobby-desc">
+            Spending quality time with my family and my dog keeps me grounded. These moments remind me
+            why I work hard and help me come back to the screen refreshed and motivated.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- IMAGE MOSAIC GALLERY using Flexbox + Grid -->
+  <section class="mosaic-section">
+    <p class="section-label">Gallery</p>
+    <h2 class="section-title">Moments in Photos</h2>
+
+    <!-- Flexbox row layout -->
+    <div class="mosaic-flex">
+      <img src="images/1.jpg" alt="Moment 1" class="mosaic-img">
+      <img src="images/2.jpg" alt="Moment 2" class="mosaic-img">
+      <img src="images/3.jpg" alt="Moment 3" class="mosaic-img">
+    </div>
+
+    <!-- Grid mosaic layout -->
+    <div class="mosaic-grid">
+      <img src="images/4.jpg" alt="Moment 4" class="mosaic-img mosaic-wide">
+      <img src="images/1.jpg" alt="Moment 5" class="mosaic-img">
+      <img src="images/2.jpg" alt="Moment 6" class="mosaic-img">
+      <img src="images/3.jpg" alt="Moment 7" class="mosaic-img">
+      <img src="images/2.jpg" alt="Moment 6" class="mosaic-img">
+    </div>
+  </section>
+
+  <!-- BACK LINK -->
+  <div class="back-section">
+    <a href="index.html" class="back-link">Return to main portfolio</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>2026s Valentina Rey Cabas Miranda. Made with care in Barranquilla</p>
+    <nav>
+      <a href="https://github.com/valncabs">GitHub</a>
+      <br>
+      <a href="#about">About me</a>
+      <br>
+      <a href="hobbies.html">My Hobbies</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
